@@ -1,0 +1,2820 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Withinter | Traffic Engineering for Global Success</title>
+<meta name="description" content="모두가 성공할 수 있는 전 세계로. Withinter는 로컬 비즈니스를 위한 글로벌 트래픽 엔지니어링을 제공합니다.">
+<meta name="keywords" content="Withinter, 위드인터, 트래픽 엔지니어링, 글로벌 마케팅, AI 컨시어지, 다낭 마케팅">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://withinter.com/">
+<meta property="og:title" content="Withinter | Traffic Engineering for Global Success">
+<meta property="og:description" content="모두가 성공할 수 있는 전 세계로.">
+<meta property="og:image" content="https://withinter.com/assets/og-image.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="Withinter">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Withinter">
+<meta name="twitter:description" content="모두가 성공할 수 있는 전 세계로.">
+
+<link rel="canonical" href="https://withinter.com/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23FFB700'>W</text></svg>">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Withinter",
+  "url": "https://withinter.com",
+  "description": "Global traffic engineering agency helping businesses succeed worldwide.",
+  "areaServed": {"@type": "Place", "name": "Global"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Withinter",
+  "priceRange": "Consultation-based",
+  "serviceType": ["Digital Presence", "Traffic Engineering", "AI Concierge"]
+}
+</script>
+
+<style>
+/* ==========================================================================
+   DESIGN TOKENS
+   ========================================================================== */
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #0A0A0F;
+  --bg-tertiary: #0F0F1A;
+  --bg-elevated: #15151F;
+  
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(255, 255, 255, 0.75);
+  --text-tertiary: rgba(255, 255, 255, 0.55);
+  --text-muted: rgba(255, 255, 255, 0.35);
+  
+  --accent-gold: #FFB700;
+  --accent-gold-dim: rgba(255, 183, 0, 0.15);
+  --accent-glow: rgba(255, 183, 0, 0.35);
+  
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  --max-width: 1280px;
+  --content-padding: clamp(1.25rem, 5vw, 4rem);
+  --section-padding: clamp(4rem, 8vw, 6.5rem);
+  
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* ==========================================================================
+   BASE
+   ========================================================================== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  font-weight: 400;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+}
+
+img, video { max-width: 100%; display: block; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+a { color: inherit; text-decoration: none; }
+
+/* ==========================================================================
+   TYPOGRAPHY — 크기 전체 축소 (라미남님 피드백)
+   ========================================================================== */
+.display-xl {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 6.5vw, 5rem);     /* was 3-7.5rem, 축소 */
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.display-lg {
+  font-family: var(--font-display);
+  font-size: clamp(1.875rem, 4.5vw, 3.5rem);   /* was 2.5-5rem, 축소 */
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.display-md {
+  font-family: var(--font-display);
+  font-size: clamp(1.625rem, 3.5vw, 2.75rem);  /* was 2-3.75rem, 축소 */
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;                         /* was 0.75rem, 축소 */
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+}
+
+.body-lg {
+  font-size: clamp(0.9375rem, 1.2vw, 1.0625rem); /* was 1.05-1.25rem, 축소 */
+  line-height: 1.65;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   LAYOUT
+   ========================================================================== */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--content-padding);
+  padding-right: var(--content-padding);
+  width: 100%;
+}
+
+section {
+  position: relative;
+  padding-top: var(--section-padding);
+  padding-bottom: var(--section-padding);
+}
+
+/* ==========================================================================
+   NAV — 로고 크기 축소 + 언어 스위처 추가
+   ========================================================================== */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 1.125rem 0;
+  background: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(0px);
+  transition: background 0.4s var(--ease-out), backdrop-filter 0.4s var(--ease-out), padding 0.3s var(--ease-out);
+}
+
+.nav.scrolled {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 0.875rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 1.125rem;                          /* was 1.5rem, 축소 */
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  display: flex;
+  align-items: baseline;
+  gap: 0.05em;
+}
+
+.logo-dot {
+  color: var(--accent-gold);
+  font-size: 1.6em;
+  line-height: 0;
+  position: relative;
+  top: 0.15em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color 0.2s var(--ease-out);
+}
+
+.nav-link:hover { color: var(--text-primary); }
+
+/* Language Switcher */
+.lang-switcher {
+  display: flex;
+  gap: 0.375rem;
+  align-items: center;
+  padding: 0.25rem;
+  border: 1px solid var(--border-default);
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.lang-btn {
+  padding: 0.25rem 0.625rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--text-tertiary);
+  border-radius: 100px;
+  transition: all 0.2s var(--ease-out);
+}
+
+.lang-btn:hover {
+  color: var(--text-primary);
+}
+
+.lang-btn.active {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+.nav-cta {
+  padding: 0.5rem 1rem;
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  font-weight: 600;
+  font-size: 0.8125rem;
+  border-radius: 100px;
+  transition: all 0.3s var(--ease-out);
+}
+
+.nav-cta:hover {
+  background: var(--accent-gold);
+  transform: translateY(-1px);
+}
+
+.nav-mobile-toggle {
+  display: none;
+  width: 24px;
+  height: 18px;
+  position: relative;
+  cursor: pointer;
+  z-index: 101;
+}
+
+.nav-mobile-toggle span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--text-primary);
+  transition: all 0.3s var(--ease-out);
+}
+
+.nav-mobile-toggle span:nth-child(1) { top: 0; }
+.nav-mobile-toggle span:nth-child(2) { top: 8px; }
+.nav-mobile-toggle span:nth-child(3) { top: 16px; }
+
+.nav-mobile-toggle.active span:nth-child(1) { transform: rotate(45deg); top: 8px; }
+.nav-mobile-toggle.active span:nth-child(2) { opacity: 0; }
+.nav-mobile-toggle.active span:nth-child(3) { transform: rotate(-45deg); top: 8px; }
+
+@media (max-width: 860px) {
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    max-width: 400px;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.98);
+    backdrop-filter: blur(20px);
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.75rem;
+    padding: 2rem;
+    transition: right 0.4s var(--ease-out);
+  }
+  .nav-links.active { right: 0; }
+  .nav-mobile-toggle { display: block; }
+  .nav-link { font-size: 1.125rem; }
+}
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+.hero {
+  min-height: 100vh;
+  padding-top: calc(var(--section-padding) * 0.7);
+  padding-bottom: calc(var(--section-padding) * 0.6);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  opacity: 0.5;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.65) 65%, rgba(0,0,0,0.95) 100%),
+    radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,0.4) 100%);
+  z-index: 1;
+}
+
+.hero-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.hero-fallback-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: 
+    radial-gradient(ellipse 80% 50% at 50% 120%, rgba(255, 183, 0, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 80% at 80% 0%, rgba(255, 183, 0, 0.06) 0%, transparent 50%),
+    linear-gradient(180deg, #0A0A0F 0%, #000000 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 960px;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  animation: fadeUp 0.8s var(--ease-out) 0.2s forwards;
+}
+
+.hero-eyebrow::before {
+  content: '';
+  width: 20px;
+  height: 1px;
+  background: var(--accent-gold);
+}
+
+.hero-title {
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  animation: fadeUp 1s var(--ease-out) 0.4s forwards;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--accent-gold);
+  font-weight: 400;
+}
+
+.hero-subtitle {
+  max-width: 600px;
+  margin-bottom: 2.5rem;
+  opacity: 0;
+  animation: fadeUp 1s var(--ease-out) 0.6s forwards;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.875rem;
+  flex-wrap: wrap;
+  margin-bottom: 4rem;
+  opacity: 0;
+  animation: fadeUp 1s var(--ease-out) 0.8s forwards;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.875rem 1.75rem;
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: 100px;
+  transition: all 0.3s var(--ease-out);
+}
+
+.btn-primary:hover {
+  background: var(--accent-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(255, 183, 0, 0.3);
+}
+
+.btn-primary svg {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.3s var(--ease-out);
+}
+
+.btn-primary:hover svg { transform: translateX(3px); }
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.875rem 1.75rem;
+  background: transparent;
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 0.875rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 100px;
+  transition: all 0.3s var(--ease-out);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--text-primary);
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1.25rem, 3vw, 3rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-subtle);
+  opacity: 0;
+  animation: fadeUp 1s var(--ease-out) 1s forwards;
+  max-width: 700px;
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.hero-stat-number {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);       /* was 2-3.25rem, 축소 */
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-gold);
+  letter-spacing: -0.03em;
+}
+
+.hero-stat-number .unit {
+  font-size: 0.45em;
+  color: var(--text-tertiary);
+  font-weight: 400;
+  margin-left: 0.15em;
+}
+
+.hero-stat-label {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 640px) {
+  .hero-stats { grid-template-columns: 1fr; gap: 1.25rem; }
+  .hero-stat { flex-direction: row; align-items: baseline; gap: 1rem; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 1.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.625rem;
+  opacity: 0;
+  animation: fadeIn 1s var(--ease-out) 1.5s forwards;
+}
+
+.scroll-indicator-line {
+  width: 1px;
+  height: 32px;
+  background: linear-gradient(to bottom, transparent, var(--text-tertiary));
+  position: relative;
+  overflow: hidden;
+}
+
+.scroll-indicator-line::after {
+  content: '';
+  position: absolute;
+  top: -32px;
+  left: 0;
+  width: 1px;
+  height: 32px;
+  background: linear-gradient(to bottom, transparent, var(--accent-gold));
+  animation: scrollDown 2s var(--ease-in-out) infinite;
+}
+
+.scroll-indicator-text {
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+@keyframes scrollDown {
+  from { top: -32px; }
+  to { top: 32px; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ==========================================================================
+   PROBLEM — 97% 크기 크게 축소
+   ========================================================================== */
+.problem {
+  background: var(--bg-secondary);
+  position: relative;
+  overflow: hidden;
+}
+
+.problem::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, var(--accent-gold), transparent);
+  opacity: 0.5;
+}
+
+.problem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .problem-grid { grid-template-columns: 1fr; }
+}
+
+.problem-text { max-width: 500px; }
+
+.problem-text .eyebrow {
+  margin-bottom: 1.25rem;
+  display: block;
+}
+
+.problem-text h2 { margin-bottom: 1.5rem; }
+
+.problem-text h2 em {
+  font-style: italic;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.problem-text p {
+  font-size: 0.9375rem;                         /* was 1.0625rem, 축소 */
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.problem-visual {
+  position: relative;
+  aspect-ratio: 5/4;                            /* 더 와이드하게 변경 */
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-subtle);
+}
+
+.problem-visual-inner {
+  position: absolute;
+  inset: 0;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: 
+    radial-gradient(ellipse at top right, rgba(255, 183, 0, 0.06) 0%, transparent 50%),
+    linear-gradient(180deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+}
+
+.problem-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.problem-metric-big {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 5rem);             /* was 4-8rem, 크게 축소! */
+  font-weight: 800;
+  line-height: 0.95;
+  color: var(--text-primary);
+  letter-spacing: -0.04em;
+}
+
+.problem-metric-big .unit {
+  color: var(--accent-gold);
+  font-size: 0.5em;
+  font-weight: 400;
+}
+
+.problem-metric-label {
+  font-size: 0.8125rem;                         /* was 0.875rem, 축소 */
+  color: var(--text-tertiary);
+  max-width: 260px;
+  line-height: 1.5;
+}
+
+.problem-quote {
+  position: relative;
+  padding-left: 1rem;
+  border-left: 2px solid var(--accent-gold);
+  font-style: italic;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   SOLUTIONS
+   ========================================================================== */
+.solutions {
+  background: var(--bg-primary);
+  position: relative;
+}
+
+.solutions-header {
+  max-width: 720px;
+  margin-bottom: 4rem;
+}
+
+.solutions-header h2 { margin: 1.25rem 0 1.5rem; }
+
+.solutions-header p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 900px) { .solutions-grid { grid-template-columns: 1fr; } }
+
+.solution-card {
+  position: relative;
+  padding: 2rem;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  transition: all 0.4s var(--ease-out);
+  overflow: hidden;
+}
+
+.solution-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-out);
+}
+
+.solution-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  background: var(--bg-elevated);
+}
+
+.solution-card:hover::before { opacity: 1; }
+
+.solution-number {
+  font-family: var(--font-display);
+  font-size: 0.8125rem;
+  color: var(--accent-gold);
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.solution-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-default);
+  border-radius: 4px;
+  color: var(--accent-gold);
+}
+
+.solution-icon svg { width: 20px; height: 20px; }
+
+.solution-title {
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.375rem;
+  letter-spacing: -0.02em;
+}
+
+.solution-subtitle {
+  font-size: 0.8125rem;
+  color: var(--accent-gold);
+  margin-bottom: 1.25rem;
+  font-weight: 500;
+}
+
+.solution-desc {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.solution-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.solution-features li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.8125rem;
+  color: var(--text-tertiary);
+  line-height: 1.5;
+}
+
+.solution-features li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 4px;
+  height: 4px;
+  background: var(--accent-gold);
+  border-radius: 50%;
+}
+
+/* ==========================================================================
+   THE MOMENT — 영상 2 풀폭 섹션 (Solutions 직후, Case Study 직전)
+   ========================================================================== */
+.moment {
+  position: relative;
+  background: var(--bg-primary);
+  padding-top: clamp(4rem, 8vw, 6.5rem);
+  padding-bottom: clamp(4rem, 8vw, 6.5rem);
+  overflow: hidden;
+}
+
+.moment-header {
+  max-width: 860px;
+  margin: 0 auto 3.5rem;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.moment-header .eyebrow {
+  display: block;
+  margin-bottom: 1.25rem;
+}
+
+.moment-header h2 {
+  margin-bottom: 1.5rem;
+}
+
+.moment-header h2 em {
+  font-style: italic;
+  color: var(--accent-gold);
+  font-weight: 400;
+}
+
+.moment-header p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.moment-video-wrapper {
+  position: relative;
+  max-width: 1180px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+  background: var(--bg-tertiary);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 183, 0, 0.05);
+}
+
+.moment-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.moment-video-overlay {
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(180deg, transparent 0%, transparent 60%, rgba(0, 0, 0, 0.5) 100%),
+    radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.15) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.moment-video-caption {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 3;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.moment-caption-left {
+  font-size: 0.6875rem;
+  letter-spacing: 0.2em;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.moment-caption-right {
+  font-size: 0.8125rem;
+  color: var(--accent-gold);
+  font-weight: 600;
+}
+
+.moment-bg-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  height: 80%;
+  max-width: 1200px;
+  background: radial-gradient(ellipse, rgba(255, 183, 0, 0.08) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.moment-stats {
+  display: flex;
+  justify-content: center;
+  gap: clamp(2rem, 5vw, 4rem);
+  margin-top: 3rem;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 2;
+}
+
+.moment-stat {
+  text-align: center;
+}
+
+.moment-stat-number {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  color: var(--accent-gold);
+  line-height: 1;
+  margin-bottom: 0.375rem;
+  letter-spacing: -0.025em;
+}
+
+.moment-stat-label {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 640px) {
+  .moment-video-wrapper {
+    aspect-ratio: 4 / 5;
+  }
+  .moment-video-caption {
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+  }
+}
+
+/* ==========================================================================
+   CASE STUDY — 위드어스 단독 강조 (돈키호테/애플스파 제거)
+   ========================================================================== */
+.case-study {
+  background: var(--bg-secondary);
+  position: relative;
+  overflow: hidden;
+}
+
+.case-study::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  background: radial-gradient(ellipse at right center, rgba(255, 183, 0, 0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.case-study-inner { position: relative; z-index: 1; }
+
+.case-study-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 4rem;
+}
+
+.case-study-header h2 { margin-top: 0.875rem; }
+
+.case-hero-card {
+  position: relative;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 2.5rem;
+}
+
+.case-hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 440px;
+}
+
+@media (max-width: 900px) {
+  .case-hero-inner { grid-template-columns: 1fr; }
+}
+
+.case-hero-media {
+  position: relative;
+  background: #0A0A14;
+  overflow: hidden;
+  min-height: 320px;
+}
+
+.case-hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  z-index: 0;
+}
+
+.case-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.5) 45%, rgba(0,0,0,0.85) 100%),
+    linear-gradient(90deg, rgba(10,10,20,0.45) 0%, transparent 40%, transparent 60%, rgba(10,10,20,0.3) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.case-hero-tag {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  z-index: 3;
+}
+
+.case-hero-tag-line {
+  width: 24px;
+  height: 1px;
+  background: var(--accent-gold);
+}
+
+.case-hero-tag-text {
+  font-size: 0.6875rem;
+  letter-spacing: 0.25em;
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.case-hero-wordmark-block {
+  position: absolute;
+  bottom: 5.25rem;
+  left: 1.25rem;
+  z-index: 3;
+}
+
+.case-hero-wordmark-main {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.8vw, 2.625rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  text-shadow: 0 2px 24px rgba(0,0,0,0.6);
+}
+
+.case-hero-wordmark-sub {
+  font-size: 0.625rem;
+  letter-spacing: 0.22em;
+  color: rgba(255,255,255,0.55);
+  margin-top: 0.625rem;
+  font-weight: 500;
+}
+
+.case-hero-data {
+  position: absolute;
+  bottom: 1.125rem;
+  left: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  z-index: 3;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.85);
+  padding-top: 0.875rem;
+  border-top: 1px solid rgba(255,255,255,0.18);
+  letter-spacing: 0.02em;
+}
+
+.case-hero-data-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.375rem;
+}
+
+.case-hero-data b {
+  color: var(--accent-gold);
+  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 1.125em;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 900px) {
+  .case-hero-media { min-height: 380px; }
+  .case-hero-wordmark-block { bottom: 6rem; }
+  .case-hero-data { font-size: 0.6875rem; gap: 1rem; }
+}
+
+.case-hero-content {
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.case-hero-content .eyebrow {
+  margin-bottom: 1rem;
+}
+
+.case-hero-content h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.375rem, 2.75vw, 2rem);     /* was 1.75-2.75rem, 축소 */
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.25rem;
+}
+
+.case-hero-content > p {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 1.75rem;
+}
+
+.case-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.case-metric-number {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 1.875rem);    /* was 1.75-2.25rem, 약간 축소 */
+  font-weight: 700;
+  color: var(--accent-gold);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  display: block;
+  margin-bottom: 0.3125rem;
+}
+
+.case-metric-label {
+  font-size: 0.6875rem;
+  color: var(--text-tertiary);
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+}
+
+.case-highlight {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.875rem;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .case-highlight { grid-template-columns: repeat(2, 1fr); }
+}
+
+.case-feature {
+  padding: 1.25rem;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  transition: all 0.3s var(--ease-out);
+}
+
+.case-feature:hover {
+  border-color: var(--accent-gold-dim);
+  background: var(--bg-elevated);
+}
+
+.case-feature-icon {
+  color: var(--accent-gold);
+  margin-bottom: 0.875rem;
+}
+
+.case-feature-icon svg { width: 18px; height: 18px; }
+
+.case-feature-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.case-feature-desc {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   PROCESS
+   ========================================================================== */
+.process {
+  background: var(--bg-primary);
+  position: relative;
+}
+
+.process-header {
+  max-width: 720px;
+  margin-bottom: 4rem;
+}
+
+.process-header h2 { margin-top: 0.875rem; }
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.875rem;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .process-steps { grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+}
+
+@media (max-width: 480px) {
+  .process-steps { grid-template-columns: 1fr; }
+}
+
+.process-step {
+  position: relative;
+  padding: 1.75rem 1.25rem;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  transition: all 0.3s var(--ease-out);
+}
+
+.process-step:hover {
+  border-color: var(--accent-gold-dim);
+  transform: translateY(-3px);
+}
+
+.process-step-number {
+  font-family: var(--font-display);
+  font-size: 2rem;                              /* was 2.5rem, 축소 */
+  font-weight: 800;
+  color: var(--accent-gold);
+  line-height: 1;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.04em;
+  opacity: 0.9;
+}
+
+.process-step-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.process-step-desc {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   TEAM
+   ========================================================================== */
+.team {
+  background: var(--bg-secondary);
+  text-align: center;
+}
+
+.team-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.team-inner .eyebrow {
+  margin-bottom: 1.25rem;
+  display: block;
+}
+
+.team-inner h2 { margin-bottom: 1.75rem; }
+
+.team-inner p {
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  max-width: 580px;
+  margin: 0 auto 1.5rem;
+}
+
+.team-values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+  margin-top: 4rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--border-subtle);
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .team-values { grid-template-columns: 1fr; }
+}
+
+.team-value h4 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  margin-bottom: 0.625rem;
+  color: var(--accent-gold);
+}
+
+.team-value p {
+  font-size: 0.8125rem;
+  color: var(--text-tertiary);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ==========================================================================
+   CTA — 이메일/카톡 제거, AI 컨시어지 유도
+   ========================================================================== */
+.cta {
+  background: var(--bg-primary);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 700px;
+  height: 700px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(255, 183, 0, 0.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.cta-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(1.25rem, 3vw, 3rem);
+  background: linear-gradient(180deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+}
+
+.cta h2 { margin: 0.875rem 0 1.25rem; }
+
+.cta h2 em {
+  font-style: italic;
+  color: var(--accent-gold);
+  font-weight: 400;
+}
+
+.cta p {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  max-width: 520px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 1rem 2rem;
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  border-radius: 100px;
+  transition: all 0.3s var(--ease-out);
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(255, 183, 0, 0.25);
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(255, 183, 0, 0.45);
+}
+
+.cta-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.cta-hint {
+  margin-top: 1.25rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.cta-hint strong {
+  color: var(--accent-gold);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.footer {
+  background: var(--bg-primary);
+  padding: 3rem 0 1.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+.footer-brand .logo { margin-bottom: 1rem; }
+
+.footer-brand p {
+  font-size: 0.8125rem;
+  color: var(--text-tertiary);
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.footer-col h5 {
+  font-size: 0.6875rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.footer-col a {
+  font-size: 0.8125rem;
+  color: var(--text-tertiary);
+  transition: color 0.2s var(--ease-out);
+}
+
+.footer-col a:hover { color: var(--text-primary); }
+
+.footer-bottom {
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+}
+
+.footer-bottom p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   VERA — AI CONCIERGE FLOATING WIDGET (우하단)
+   ========================================================================== */
+.vera-widget {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 999;
+}
+
+/* Floating Button */
+.vera-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-gold) 0%, #E5A500 100%);
+  color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(255, 183, 0, 0.35), 0 0 0 0 rgba(255, 183, 0, 0.7);
+  transition: all 0.3s var(--ease-out);
+  position: relative;
+  animation: veraPulse 2.5s ease-in-out infinite;
+}
+
+.vera-button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 15px 40px rgba(255, 183, 0, 0.5);
+}
+
+.vera-button svg {
+  width: 26px;
+  height: 26px;
+}
+
+.vera-button.open svg { display: none; }
+
+.vera-button.open::before {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 2px;
+  background: var(--bg-primary);
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+
+.vera-button.open::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 2px;
+  background: var(--bg-primary);
+  transform: rotate(-45deg);
+  border-radius: 2px;
+}
+
+@keyframes veraPulse {
+  0%, 100% { box-shadow: 0 10px 30px rgba(255, 183, 0, 0.35), 0 0 0 0 rgba(255, 183, 0, 0.5); }
+  50% { box-shadow: 0 10px 30px rgba(255, 183, 0, 0.35), 0 0 0 16px rgba(255, 183, 0, 0); }
+}
+
+/* Notification Dot */
+.vera-notification {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 10px;
+  height: 10px;
+  background: #FF4444;
+  border-radius: 50%;
+  border: 2px solid var(--bg-primary);
+}
+
+/* Chat Window */
+.vera-chat {
+  position: absolute;
+  bottom: 80px;
+  right: 0;
+  width: 360px;
+  max-width: calc(100vw - 3rem);
+  height: 520px;
+  max-height: calc(100vh - 140px);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  overflow: hidden;
+  display: none;
+  flex-direction: column;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+  animation: veraOpen 0.35s var(--ease-out);
+}
+
+.vera-chat.open { display: flex; }
+
+@keyframes veraOpen {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 480px) {
+  .vera-chat {
+    width: calc(100vw - 2rem);
+    right: -0.5rem;
+    bottom: 76px;
+    height: 70vh;
+  }
+}
+
+/* Chat Header */
+.vera-header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(180deg, rgba(255, 183, 0, 0.06) 0%, transparent 100%);
+}
+
+.vera-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-gold) 0%, #E5A500 100%);
+  color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: -0.03em;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.vera-avatar::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 10px;
+  height: 10px;
+  background: #22C55E;
+  border: 2px solid var(--bg-tertiary);
+  border-radius: 50%;
+}
+
+.vera-info h4 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  margin-bottom: 0.125rem;
+}
+
+.vera-info span {
+  font-size: 0.6875rem;
+  color: var(--text-tertiary);
+  letter-spacing: 0.05em;
+}
+
+/* Chat Messages */
+.vera-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.vera-messages::-webkit-scrollbar {
+  width: 4px;
+}
+.vera-messages::-webkit-scrollbar-track {
+  background: transparent;
+}
+.vera-messages::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 2px;
+}
+
+.vera-message {
+  max-width: 85%;
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  animation: msgIn 0.3s var(--ease-out);
+}
+
+@keyframes msgIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.vera-message.bot {
+  align-self: flex-start;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border-bottom-left-radius: 4px;
+}
+
+.vera-message.user {
+  align-self: flex-end;
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+  border-bottom-right-radius: 4px;
+  font-weight: 500;
+}
+
+/* Quick Replies */
+.vera-quick-replies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0 1.25rem 0.75rem;
+}
+
+.vera-quick-reply {
+  padding: 0.5rem 0.875rem;
+  background: transparent;
+  border: 1px solid var(--border-default);
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s var(--ease-out);
+}
+
+.vera-quick-reply:hover {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+  background: var(--accent-gold-dim);
+}
+
+/* Chat Input */
+.vera-input-area {
+  padding: 0.875rem 1rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.vera-input {
+  flex: 1;
+  padding: 0.625rem 0.875rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 100px;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s var(--ease-out);
+}
+
+.vera-input:focus {
+  border-color: var(--accent-gold);
+}
+
+.vera-input::placeholder {
+  color: var(--text-muted);
+}
+
+.vera-send {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s var(--ease-out);
+  flex-shrink: 0;
+}
+
+.vera-send:hover {
+  transform: scale(1.06);
+}
+
+.vera-send svg {
+  width: 16px;
+  height: 16px;
+}
+
+.vera-footer {
+  padding: 0.625rem 1rem;
+  text-align: center;
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.vera-footer strong {
+  color: var(--accent-gold);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   SCROLL REVEAL
+   ========================================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== NAV ==================== -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      Withinter<span class="logo-dot">.</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#solutions" class="nav-link" data-i18n="nav.solutions">Solutions</a>
+      <a href="#case-study" class="nav-link" data-i18n="nav.case">Case Study</a>
+      <a href="#process" class="nav-link" data-i18n="nav.process">Process</a>
+      <a href="#team" class="nav-link" data-i18n="nav.team">Team</a>
+      
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      
+      <a href="#contact" class="nav-cta" data-i18n="nav.cta">Get Started</a>
+    </div>
+    <button class="nav-mobile-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-fallback-bg"></div>
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
+      <source src="assets/hero-bg.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-grain"></div>
+  </div>
+  
+  <div class="container hero-content">
+    <div class="hero-eyebrow">
+      <span class="eyebrow" data-i18n="hero.eyebrow">Traffic Engineering</span>
+    </div>
+    
+    <h1 class="display-xl hero-title" data-i18n="hero.title">
+      모두가 성공할 수 있는<br>
+      <em>전 세계로.</em>
+    </h1>
+    
+    <p class="body-lg hero-subtitle" data-i18n="hero.subtitle">
+      검증된 시스템으로 로컬 비즈니스를 글로벌 브랜드로 성장시킵니다.
+    </p>
+    
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="openVera()" data-i18n="hero.cta_primary">
+        Talk to Vera
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </button>
+      <a href="#case-study" class="btn-secondary" data-i18n="hero.cta_secondary">
+        See Proof
+      </a>
+    </div>
+    
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-number">10<span class="unit" data-i18n="hero.stat1_unit">팀/월</span></div>
+        <div class="hero-stat-label" data-i18n="hero.stat1_label">월 평균 파트너 예약</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">30<span class="unit" data-i18n="hero.stat2_unit">팀/월</span></div>
+        <div class="hero-stat-label" data-i18n="hero.stat2_label">피크 시즌 최대</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">5+<span class="unit" data-i18n="hero.stat3_unit">국가</span></div>
+        <div class="hero-stat-label" data-i18n="hero.stat3_label">다국적 유입</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="scroll-indicator">
+    <span class="scroll-indicator-text">Scroll</span>
+    <div class="scroll-indicator-line"></div>
+  </div>
+</section>
+
+<!-- ==================== PROBLEM ==================== -->
+<section class="problem">
+  <div class="container">
+    <div class="problem-grid">
+      <div class="problem-text reveal">
+        <span class="eyebrow" data-i18n="problem.eyebrow">The Reality</span>
+        <h2 class="display-md" data-i18n="problem.title">
+          좋은 비즈니스인데<br>
+          <em>세상이 모릅니다.</em>
+        </h2>
+        <p data-i18n="problem.p1">
+          정성스러운 서비스, 특별한 경험, 합리적인 가격. 
+          그런데 전 세계 잠재 고객들은 당신의 존재조차 모릅니다.
+        </p>
+        <p data-i18n="problem.p2">
+          검색되지 않으면, 발견되지 않으면, 예약되지 않습니다. 
+          아무리 좋은 비즈니스도 <em style="color:var(--accent-gold); font-style:normal; white-space:nowrap;">보이지 않으면</em> 
+          존재하지 않는 것과 같습니다.
+        </p>
+      </div>
+      
+      <div class="problem-visual reveal">
+        <div class="problem-visual-inner">
+          <div class="problem-metric">
+            <div class="problem-metric-big">
+              97<span class="unit">%</span>
+            </div>
+            <div class="problem-metric-label" data-i18n="problem.metric_label">
+              소비자가 검색으로<br>로컬 비즈니스를 찾습니다
+            </div>
+          </div>
+          
+          <div class="problem-quote" data-i18n="problem.quote">
+            "보이지 않는 비즈니스는, 존재하지 않는 것과 같다."
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SOLUTIONS ==================== -->
+<section class="solutions" id="solutions">
+  <div class="container">
+    <div class="solutions-header reveal">
+      <span class="eyebrow" data-i18n="solutions.eyebrow">What We Do</span>
+      <h2 class="display-lg" data-i18n="solutions.title">
+        Three layers.<br>One system.
+      </h2>
+      <p data-i18n="solutions.desc">
+        고객이 <strong style="color:var(--text-primary);">발견</strong>하고, 
+        <strong style="color:var(--text-primary);">이해</strong>하고, 
+        <strong style="color:var(--text-primary);">예약</strong>하는 통합 엔진.
+      </p>
+    </div>
+    
+    <div class="solutions-grid">
+      <div class="solution-card reveal">
+        <div class="solution-number">01 / Foundation</div>
+        <div class="solution-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="4" width="18" height="12" rx="1"/>
+            <path d="M8 21h8M12 17v4M7 8h10M7 12h6"/>
+          </svg>
+        </div>
+        <h3 class="solution-title" data-i18n="sol1.title">Digital Presence</h3>
+        <p class="solution-subtitle" data-i18n="sol1.subtitle">다국어 디지털 홈, 제대로 짓다</p>
+        <p class="solution-desc" data-i18n="sol1.desc">
+          전 세계에서 접속 가능한 반응형 웹사이트와, 예약까지 자연스럽게 이어지는 퍼널.
+        </p>
+        <ul class="solution-features">
+          <li data-i18n="sol1.f1">다국어 반응형 랜딩</li>
+          <li data-i18n="sol1.f2">글로벌 프로필 통합</li>
+          <li data-i18n="sol1.f3">예약 퍼널 최적화</li>
+          <li data-i18n="sol1.f4">모바일 최우선 설계</li>
+        </ul>
+      </div>
+      
+      <div class="solution-card reveal">
+        <div class="solution-number">02 / Engine</div>
+        <div class="solution-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
+          </svg>
+        </div>
+        <h3 class="solution-title" data-i18n="sol2.title">Traffic Engineering</h3>
+        <p class="solution-subtitle" data-i18n="sol2.subtitle">고객이 당신을 찾는 경로를 설계합니다</p>
+        <p class="solution-desc" data-i18n="sol2.desc">
+          전 세계 잠재 고객이 당신의 비즈니스에 도달하는 길을 설계·유지합니다. 방법은 공개하지 않는 우리만의 시스템입니다.
+        </p>
+        <ul class="solution-features">
+          <li data-i18n="sol2.f1">Global Discovery Layer</li>
+          <li data-i18n="sol2.f2">다국어 유입 아키텍처</li>
+          <li data-i18n="sol2.f3">지역별 포지셔닝</li>
+          <li data-i18n="sol2.f4">지속적 성능 튜닝</li>
+        </ul>
+      </div>
+      
+      <div class="solution-card reveal">
+        <div class="solution-number">03 / Automation</div>
+        <div class="solution-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+        </div>
+        <h3 class="solution-title" data-i18n="sol3.title">AI Concierge</h3>
+        <p class="solution-subtitle" data-i18n="sol3.subtitle">24시간, 모든 언어로 응대</p>
+        <p class="solution-desc" data-i18n="sol3.desc">
+          고객의 언어로 즉시 응답하는 맞춤형 AI. 문의가 예약이 되는 시간을 극단적으로 단축합니다.
+        </p>
+        <ul class="solution-features">
+          <li data-i18n="sol3.f1">업장 맞춤 학습 챗봇</li>
+          <li data-i18n="sol3.f2">다국어 실시간 응대</li>
+          <li data-i18n="sol3.f3">FAQ → 예약 자동 연결</li>
+          <li data-i18n="sol3.f4">상담 이력 분석 리포트</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== THE MOMENT — 영상 2 풀폭 섹션 ==================== -->
+<section class="moment" id="moment">
+  <div class="moment-bg-glow"></div>
+  <div class="container">
+    <div class="moment-header reveal">
+      <span class="eyebrow" data-i18n="moment.eyebrow">The Moment</span>
+      <h2 class="display-lg" data-i18n="moment.title">
+        시스템이 작동하면,<br>
+        <em>세상이 당신을 찾습니다.</em>
+      </h2>
+      <p data-i18n="moment.subtitle">
+        국적도, 업종도, 규모도 다른 파트너들이 같은 질문을 했고, 같은 답을 얻었습니다. Withinter의 시스템은 수치가 아닌 <em style="color:var(--accent-gold); font-style:normal;">사장님들의 얼굴</em>로 증명됩니다.
+      </p>
+    </div>
+    
+    <div class="moment-video-wrapper reveal">
+      <video class="moment-video" autoplay muted loop playsinline poster="assets/clients-poster.jpg">
+        <source src="assets/clients-joy.mp4" type="video/mp4">
+      </video>
+      <div class="moment-video-overlay"></div>
+      <div class="moment-video-caption">
+        <div class="moment-caption-left" data-i18n="moment.caption_left">Partners · Multinational · Real Clients</div>
+        <div class="moment-caption-right" data-i18n="moment.caption_right">withinter.com</div>
+      </div>
+    </div>
+    
+    <div class="moment-stats reveal">
+      <div class="moment-stat">
+        <div class="moment-stat-number">10+</div>
+        <div class="moment-stat-label" data-i18n="moment.s1">월 평균 파트너 예약</div>
+      </div>
+      <div class="moment-stat">
+        <div class="moment-stat-number">30</div>
+        <div class="moment-stat-label" data-i18n="moment.s2">피크 시즌 최대</div>
+      </div>
+      <div class="moment-stat">
+        <div class="moment-stat-number">5+</div>
+        <div class="moment-stat-label" data-i18n="moment.s3">다국적 유입 국가</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CASE STUDY ==================== -->
+<section class="case-study" id="case-study">
+  <div class="container case-study-inner">
+    <div class="case-study-header reveal">
+      <span class="eyebrow" data-i18n="case.eyebrow">Proven Case Study</span>
+      <h2 class="display-lg" data-i18n="case.title">위드어스 풀빌라.</h2>
+    </div>
+    
+    <div class="case-hero-card reveal">
+      <div class="case-hero-inner">
+        <div class="case-hero-media">
+          <!-- 실제 풀빌라 사진 -->
+          <img class="case-hero-photo" src="assets/withusforyou-villa.jpg" alt="Withusforyou Pool Villa · Da Nang" loading="lazy">
+          
+          <!-- 다크 그라데이션 오버레이 -->
+          <div class="case-hero-overlay"></div>
+          
+          <!-- 상단 태그 -->
+          <div class="case-hero-tag">
+            <div class="case-hero-tag-line"></div>
+            <span class="case-hero-tag-text">2024 · DA NANG</span>
+          </div>
+          
+          <!-- 중앙 워드마크 -->
+          <div class="case-hero-wordmark-block">
+            <div class="case-hero-wordmark-main">WITHUS<br>FORYOU</div>
+            <div class="case-hero-wordmark-sub">━━━ POOL VILLA</div>
+          </div>
+          
+          <!-- 하단 데이터 -->
+          <div class="case-hero-data">
+            <div class="case-hero-data-row"><b>10</b> teams / month</div>
+            <div class="case-hero-data-row"><b>30</b> teams / peak</div>
+            <div class="case-hero-data-row"><b>5+</b> countries</div>
+          </div>
+        </div>
+        
+        <div class="case-hero-content">
+          <span class="eyebrow">withusforyou.com</span>
+          <h3 data-i18n="case.headline">
+            다낭 프리미엄 풀빌라,<br>월 10팀을 안정적으로.
+          </h3>
+          <p data-i18n="case.body">
+            위드어스는 위드인터의 첫 파트너이자 가장 오랜 증거입니다. 
+            런칭 후 빠르게 월 평균 10팀의 예약을 확보했고, 
+            성수기에는 피크 30팀까지 도달했습니다. 
+            한국, 유럽, 미국, 일본 — 다국적 고객이 직접 방문합니다.
+          </p>
+          
+          <div class="case-metrics">
+            <div>
+              <div class="case-metric-number">10</div>
+              <div class="case-metric-label" data-i18n="case.m1">월 평균 예약 (팀)</div>
+            </div>
+            <div>
+              <div class="case-metric-number">30</div>
+              <div class="case-metric-label" data-i18n="case.m2">피크 최대 (팀/월)</div>
+            </div>
+            <div>
+              <div class="case-metric-number">5+</div>
+              <div class="case-metric-label" data-i18n="case.m3">글로벌 유입 국가</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="case-highlight reveal">
+      <div class="case-feature">
+        <div class="case-feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M3 9h18M9 21V9"/>
+          </svg>
+        </div>
+        <div class="case-feature-title" data-i18n="case.f1_title">맞춤 웹사이트</div>
+        <div class="case-feature-desc" data-i18n="case.f1_desc">다국어·모바일 최적화</div>
+      </div>
+      
+      <div class="case-feature">
+        <div class="case-feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="M21 21l-4.35-4.35"/>
+          </svg>
+        </div>
+        <div class="case-feature-title" data-i18n="case.f2_title">Global Discovery</div>
+        <div class="case-feature-desc" data-i18n="case.f2_desc">전 세계 유입 아키텍처</div>
+      </div>
+      
+      <div class="case-feature">
+        <div class="case-feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        <div class="case-feature-title" data-i18n="case.f3_title">AI 컨시어지</div>
+        <div class="case-feature-desc" data-i18n="case.f3_desc">다국어 24시간 응대</div>
+      </div>
+      
+      <div class="case-feature">
+        <div class="case-feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <path d="M22 4L12 14.01l-3-3"/>
+          </svg>
+        </div>
+        <div class="case-feature-title" data-i18n="case.f4_title">검증된 실적</div>
+        <div class="case-feature-desc" data-i18n="case.f4_desc">월 10팀, 피크 30팀</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PROCESS ==================== -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="process-header reveal">
+      <span class="eyebrow" data-i18n="process.eyebrow">How We Work</span>
+      <h2 class="display-lg" data-i18n="process.title">
+        From 0 to launch,<br>in 5 steps.
+      </h2>
+    </div>
+    
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="process-step-number">01</div>
+        <div class="process-step-title" data-i18n="p1.title">상담</div>
+        <div class="process-step-desc" data-i18n="p1.desc">현황과 목표를 깊이 있게 파악</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step-number">02</div>
+        <div class="process-step-title" data-i18n="p2.title">분석</div>
+        <div class="process-step-desc" data-i18n="p2.desc">시장·경쟁·노출 가능성 진단</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step-number">03</div>
+        <div class="process-step-title" data-i18n="p3.title">설계</div>
+        <div class="process-step-desc" data-i18n="p3.desc">3-Layer 시스템 맞춤 구성</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step-number">04</div>
+        <div class="process-step-title" data-i18n="p4.title">구축</div>
+        <div class="process-step-desc" data-i18n="p4.desc">웹·엔진·AI 동시 구축</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step-number">05</div>
+        <div class="process-step-title" data-i18n="p5.title">론칭</div>
+        <div class="process-step-desc" data-i18n="p5.desc">데이터 기반 지속 최적화</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TEAM ==================== -->
+<section class="team" id="team">
+  <div class="container team-inner reveal">
+    <span class="eyebrow" data-i18n="team.eyebrow">Who We Are</span>
+    <h2 class="display-lg" data-i18n="team.title">
+      Built by operators,<br>not agencies.
+    </h2>
+    <p data-i18n="team.p1">
+      Withinter는 현지에서 직접 비즈니스를 운영하며 검증해온 
+      사람들이 만든 팀입니다. 우리 업장에서 먼저 실험했고, 
+      결과가 나온 시스템만 파트너에게 적용합니다.
+    </p>
+    <p data-i18n="team.p2">
+      에이전시처럼 보고서만 쓰지 않습니다.<br>
+      당신의 비즈니스가 실제 고객을 만나는 그 순간까지<br>
+      <em style="color:var(--accent-gold); font-style:normal;">함께 실행하는</em> 팀입니다.
+    </p>
+    
+    <div class="team-values">
+      <div class="team-value">
+        <h4 data-i18n="team.v1_title">Operator First</h4>
+        <p data-i18n="team.v1_desc">이론이 아닌 실전. 우리가 먼저 검증한 방법만 씁니다.</p>
+      </div>
+      <div class="team-value">
+        <h4 data-i18n="team.v2_title">Results-Driven</h4>
+        <p data-i18n="team.v2_desc">아름다운 디자인이 아닌 실제 예약을 만듭니다.</p>
+      </div>
+      <div class="team-value">
+        <h4 data-i18n="team.v3_title">Long-Term Partnership</h4>
+        <p data-i18n="team.v3_desc">런칭이 끝이 아닙니다. 데이터와 함께 성장합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA — Vera로 유도 ==================== -->
+<section class="cta" id="contact">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <span class="eyebrow" data-i18n="cta.eyebrow">Start Here</span>
+      <h2 class="display-lg" data-i18n="cta.title">
+        세상은 이미 당신을<br>
+        <em>찾고 있습니다.</em>
+      </h2>
+      <p data-i18n="cta.p">
+        Withinter는 한정된 파트너와만 깊이 있게 작업합니다.<br>
+        지금 Vera에게 말을 걸어보세요.<br>
+        어떤 언어로든 답변합니다.
+      </p>
+      
+      <button class="cta-button" onclick="openVera()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        </svg>
+        <span data-i18n="cta.button">Talk to Vera</span>
+      </button>
+      
+      <div class="cta-hint" data-i18n="cta.hint">
+        <strong>Vera</strong> — Your AI Concierge · Responds in any language
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          Withinter<span class="logo-dot">.</span>
+        </a>
+        <p data-i18n="footer.tagline">
+          Traffic Engineering for Global Success.
+        </p>
+      </div>
+      
+      <div class="footer-col">
+        <h5 data-i18n="footer.col1">Solutions</h5>
+        <ul>
+          <li><a href="#solutions">Digital Presence</a></li>
+          <li><a href="#solutions">Traffic Engineering</a></li>
+          <li><a href="#solutions">AI Concierge</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h5 data-i18n="footer.col2">Company</h5>
+        <ul>
+          <li><a href="#case-study" data-i18n="nav.case">Case Study</a></li>
+          <li><a href="#process" data-i18n="nav.process">Process</a></li>
+          <li><a href="#team" data-i18n="nav.team">Team</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2026 Withinter. All rights reserved.</p>
+      <p data-i18n="footer.powered">Powered by <strong style="color:var(--accent-gold);">Vera</strong>.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== VERA — AI CONCIERGE ==================== -->
+<div class="vera-widget">
+  <button class="vera-button" id="veraButton" aria-label="Open chat">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="vera-notification"></span>
+  </button>
+  
+  <div class="vera-chat" id="veraChat">
+    <div class="vera-header">
+      <div class="vera-avatar">V</div>
+      <div class="vera-info">
+        <h4>Vera</h4>
+        <span data-i18n="vera.status">AI Concierge · Online</span>
+      </div>
+    </div>
+    
+    <div class="vera-messages" id="veraMessages">
+      <div class="vera-message bot">
+        <span data-i18n="vera.greeting">안녕하세요! 저는 Vera예요. Withinter 서비스에 대해 무엇이든 물어보세요. 한국어, English, Tiếng Việt, ภาษาไทย, 中文 — 어떤 언어로든 답변해드립니다.</span>
+      </div>
+    </div>
+    
+    <div class="vera-quick-replies" id="veraQuickReplies">
+      <button class="vera-quick-reply" data-message="서비스가 궁금해요" data-i18n="vera.q1">서비스가 궁금해요</button>
+      <button class="vera-quick-reply" data-message="가격이 어떻게 되나요?" data-i18n="vera.q2">가격이 어떻게 되나요?</button>
+      <button class="vera-quick-reply" data-message="상담을 받고 싶어요" data-i18n="vera.q3">상담을 받고 싶어요</button>
+    </div>
+    
+    <div class="vera-input-area">
+      <input type="text" class="vera-input" id="veraInput" placeholder="메시지 입력..." data-i18n-placeholder="vera.placeholder">
+      <button class="vera-send" id="veraSend" aria-label="Send">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+        </svg>
+      </button>
+    </div>
+    
+    <div class="vera-footer">
+      <strong>Vera</strong> — <span data-i18n="vera.footer">Withinter AI Concierge</span>
+    </div>
+  </div>
+</div>
+
+<script>
+// =============== i18n — 한/영 번역 데이터 ===============
+const i18n = {
+  ko: {
+    'nav.solutions': 'Solutions',
+    'nav.case': 'Case Study',
+    'nav.process': 'Process',
+    'nav.team': 'Team',
+    'nav.cta': 'Get Started',
+    'hero.eyebrow': 'Traffic Engineering',
+    'hero.title': '모두가 성공할 수 있는<br><em>전 세계로.</em>',
+    'hero.subtitle': '검증된 시스템으로 로컬 비즈니스를 글로벌 브랜드로 성장시킵니다.',
+    'hero.cta_primary': 'Talk to Vera',
+    'hero.cta_secondary': 'See Proof',
+    'hero.stat1_unit': '팀/월',
+    'hero.stat1_label': '월 평균 파트너 예약',
+    'hero.stat2_unit': '팀/월',
+    'hero.stat2_label': '피크 시즌 최대',
+    'hero.stat3_unit': '국가',
+    'hero.stat3_label': '다국적 유입',
+    'problem.eyebrow': 'The Reality',
+    'problem.title': '좋은 비즈니스인데<br><em>세상이 모릅니다.</em>',
+    'problem.p1': '정성스러운 서비스, 특별한 경험, 합리적인 가격. 그런데 전 세계 잠재 고객들은 당신의 존재조차 모릅니다.',
+    'problem.p2': '검색되지 않으면, 발견되지 않으면, 예약되지 않습니다. 아무리 좋은 비즈니스도 <em style="color:var(--accent-gold); font-style:normal; white-space:nowrap;">보이지 않으면</em> 존재하지 않는 것과 같습니다.',
+    'problem.metric_label': '소비자가 검색으로<br>로컬 비즈니스를 찾습니다',
+    'problem.quote': '"보이지 않는 비즈니스는, 존재하지 않는 것과 같다."',
+    'solutions.eyebrow': 'What We Do',
+    'solutions.title': 'Three layers.<br>One system.',
+    'solutions.desc': '고객이 <strong style="color:var(--text-primary);">발견</strong>하고, <strong style="color:var(--text-primary);">이해</strong>하고, <strong style="color:var(--text-primary);">예약</strong>하는 통합 엔진.',
+    'sol1.title': 'Digital Presence',
+    'sol1.subtitle': '다국어 디지털 홈, 제대로 짓다',
+    'sol1.desc': '전 세계에서 접속 가능한 반응형 웹사이트와, 예약까지 자연스럽게 이어지는 퍼널.',
+    'sol1.f1': '다국어 반응형 랜딩',
+    'sol1.f2': '글로벌 프로필 통합',
+    'sol1.f3': '예약 퍼널 최적화',
+    'sol1.f4': '모바일 최우선 설계',
+    'sol2.title': 'Traffic Engineering',
+    'sol2.subtitle': '고객이 당신을 찾는 경로를 설계합니다',
+    'sol2.desc': '전 세계 잠재 고객이 당신의 비즈니스에 도달하는 길을 설계·유지합니다. 방법은 공개하지 않는 우리만의 시스템입니다.',
+    'sol2.f1': 'Global Discovery Layer',
+    'sol2.f2': '다국어 유입 아키텍처',
+    'sol2.f3': '지역별 포지셔닝',
+    'sol2.f4': '지속적 성능 튜닝',
+    'sol3.title': 'AI Concierge',
+    'sol3.subtitle': '24시간, 모든 언어로 응대',
+    'sol3.desc': '고객의 언어로 즉시 응답하는 맞춤형 AI. 문의가 예약이 되는 시간을 극단적으로 단축합니다.',
+    'sol3.f1': '업장 맞춤 학습 챗봇',
+    'sol3.f2': '다국어 실시간 응대',
+    'sol3.f3': 'FAQ → 예약 자동 연결',
+    'sol3.f4': '상담 이력 분석 리포트',
+    'moment.eyebrow': 'The Moment',
+    'moment.title': '시스템이 작동하면,<br><em>세상이 당신을 찾습니다.</em>',
+    'moment.subtitle': '국적도, 업종도, 규모도 다른 파트너들이 같은 질문을 했고, 같은 답을 얻었습니다. Withinter의 시스템은 수치가 아닌 <em style="color:var(--accent-gold); font-style:normal;">사장님들의 얼굴</em>로 증명됩니다.',
+    'moment.caption_left': 'Partners · Multinational · Real Clients',
+    'moment.caption_right': 'withinter.com',
+    'moment.s1': '월 평균 파트너 예약',
+    'moment.s2': '피크 시즌 최대',
+    'moment.s3': '다국적 유입 국가',
+    'case.eyebrow': 'Proven Case Study',
+    'case.title': '위드어스 풀빌라.',
+    'case.headline': '다낭 프리미엄 풀빌라,<br>월 10팀을 안정적으로.',
+    'case.body': '위드어스는 위드인터의 첫 파트너이자 가장 오랜 증거입니다. 런칭 후 빠르게 월 평균 10팀의 예약을 확보했고, 성수기에는 피크 30팀까지 도달했습니다. 한국, 유럽, 미국, 일본 — 다국적 고객이 직접 방문합니다.',
+    'case.m1': '월 평균 예약 (팀)',
+    'case.m2': '피크 최대 (팀/월)',
+    'case.m3': '글로벌 유입 국가',
+    'case.f1_title': '맞춤 웹사이트',
+    'case.f1_desc': '다국어·모바일 최적화',
+    'case.f2_title': 'Global Discovery',
+    'case.f2_desc': '전 세계 유입 아키텍처',
+    'case.f3_title': 'AI 컨시어지',
+    'case.f3_desc': '다국어 24시간 응대',
+    'case.f4_title': '검증된 실적',
+    'case.f4_desc': '월 10팀, 피크 30팀',
+    'process.eyebrow': 'How We Work',
+    'process.title': 'From 0 to launch,<br>in 5 steps.',
+    'p1.title': '상담', 'p1.desc': '현황과 목표를 깊이 있게 파악',
+    'p2.title': '분석', 'p2.desc': '시장·경쟁·노출 가능성 진단',
+    'p3.title': '설계', 'p3.desc': '3-Layer 시스템 맞춤 구성',
+    'p4.title': '구축', 'p4.desc': '웹·엔진·AI 동시 구축',
+    'p5.title': '론칭', 'p5.desc': '데이터 기반 지속 최적화',
+    'team.eyebrow': 'Who We Are',
+    'team.title': 'Built by operators,<br>not agencies.',
+    'team.p1': 'Withinter는 현지에서 직접 비즈니스를 운영하며 검증해온 사람들이 만든 팀입니다. 우리 업장에서 먼저 실험했고, 결과가 나온 시스템만 파트너에게 적용합니다.',
+    'team.p2': '에이전시처럼 보고서만 쓰지 않습니다.<br>당신의 비즈니스가 실제 고객을 만나는 그 순간까지<br><em style="color:var(--accent-gold); font-style:normal;">함께 실행하는</em> 팀입니다.',
+    'team.v1_title': 'Operator First',
+    'team.v1_desc': '이론이 아닌 실전. 우리가 먼저 검증한 방법만 씁니다.',
+    'team.v2_title': 'Results-Driven',
+    'team.v2_desc': '아름다운 디자인이 아닌 실제 예약을 만듭니다.',
+    'team.v3_title': 'Long-Term Partnership',
+    'team.v3_desc': '런칭이 끝이 아닙니다. 데이터와 함께 성장합니다.',
+    'cta.eyebrow': 'Start Here',
+    'cta.title': '세상은 이미 당신을<br><em>찾고 있습니다.</em>',
+    'cta.p': 'Withinter는 한정된 파트너와만 깊이 있게 작업합니다.<br>지금 Vera에게 말을 걸어보세요.<br>어떤 언어로든 답변합니다.',
+    'cta.button': 'Talk to Vera',
+    'cta.hint': '<strong>Vera</strong> — Your AI Concierge · Responds in any language',
+    'footer.tagline': 'Traffic Engineering for Global Success.',
+    'footer.col1': 'Solutions',
+    'footer.col2': 'Company',
+    'footer.powered': 'Powered by <strong style="color:var(--accent-gold);">Vera</strong>.',
+    'vera.status': 'AI Concierge · Online',
+    'vera.greeting': '안녕하세요! 저는 Vera예요. Withinter 서비스에 대해 무엇이든 물어보세요. 한국어, English, Tiếng Việt, ภาษาไทย, 中文 — 어떤 언어로든 답변해드립니다.',
+    'vera.q1': '서비스가 궁금해요',
+    'vera.q2': '가격이 어떻게 되나요?',
+    'vera.q3': '상담을 받고 싶어요',
+    'vera.placeholder': '메시지 입력...',
+    'vera.footer': 'Withinter AI Concierge'
+  },
+  en: {
+    'nav.solutions': 'Solutions',
+    'nav.case': 'Case Study',
+    'nav.process': 'Process',
+    'nav.team': 'Team',
+    'nav.cta': 'Get Started',
+    'hero.eyebrow': 'Traffic Engineering',
+    'hero.title': 'Where everyone<br>can <em>succeed globally.</em>',
+    'hero.subtitle': 'Proven systems that transform local businesses into global brands.',
+    'hero.cta_primary': 'Talk to Vera',
+    'hero.cta_secondary': 'See Proof',
+    'hero.stat1_unit': 'teams/mo',
+    'hero.stat1_label': 'Avg. partner bookings',
+    'hero.stat2_unit': 'teams/mo',
+    'hero.stat2_label': 'Peak season max',
+    'hero.stat3_unit': 'countries',
+    'hero.stat3_label': 'International reach',
+    'problem.eyebrow': 'The Reality',
+    'problem.title': 'Great businesses<br><em>nobody knows.</em>',
+    'problem.p1': 'Devoted service, unique experiences, fair prices. Yet billions of potential customers worldwide have no idea you exist.',
+    'problem.p2': 'Not found means not booked. Even the best business is <em style="color:var(--accent-gold); font-style:normal;">invisible</em> without the right systems in place.',
+    'problem.metric_label': 'of consumers search online<br>to find local businesses',
+    'problem.quote': '"An invisible business is the same as one that does not exist."',
+    'solutions.eyebrow': 'What We Do',
+    'solutions.title': 'Three layers.<br>One system.',
+    'solutions.desc': 'An integrated engine where customers <strong style="color:var(--text-primary);">discover</strong>, <strong style="color:var(--text-primary);">understand</strong>, and <strong style="color:var(--text-primary);">book</strong>.',
+    'sol1.title': 'Digital Presence',
+    'sol1.subtitle': 'Your multilingual digital home, done right',
+    'sol1.desc': 'Globally accessible responsive websites with seamless funnels that guide visitors all the way to booking.',
+    'sol1.f1': 'Multilingual responsive landing',
+    'sol1.f2': 'Global profile integration',
+    'sol1.f3': 'Booking funnel optimization',
+    'sol1.f4': 'Mobile-first architecture',
+    'sol2.title': 'Traffic Engineering',
+    'sol2.subtitle': 'We design the paths customers use to find you',
+    'sol2.desc': 'We architect and maintain the pathways through which global customers reach your business. Our system — methods we do not disclose.',
+    'sol2.f1': 'Global Discovery Layer',
+    'sol2.f2': 'Multilingual inflow architecture',
+    'sol2.f3': 'Regional positioning',
+    'sol2.f4': 'Continuous performance tuning',
+    'sol3.title': 'AI Concierge',
+    'sol3.subtitle': '24/7, in every language',
+    'sol3.desc': 'Custom AI that responds instantly in your customer\'s native language. Dramatically shortens the time from inquiry to booking.',
+    'sol3.f1': 'Business-trained chatbot',
+    'sol3.f2': 'Real-time multilingual response',
+    'sol3.f3': 'FAQ → booking automation',
+    'sol3.f4': 'Conversation analytics',
+    'moment.eyebrow': 'The Moment',
+    'moment.title': 'When the system works,<br><em>the world finds you.</em>',
+    'moment.subtitle': 'Partners from different nationalities, industries, and scales asked the same question and got the same answer. Withinter\'s system is proven not by numbers, but by <em style="color:var(--accent-gold); font-style:normal;">our partners\' faces</em>.',
+    'moment.caption_left': 'Partners · Multinational · Real Clients',
+    'moment.caption_right': 'withinter.com',
+    'moment.s1': 'Avg. partner bookings/mo',
+    'moment.s2': 'Peak season max',
+    'moment.s3': 'International source countries',
+    'case.eyebrow': 'Proven Case Study',
+    'case.title': 'Withusforyou Pool Villa.',
+    'case.headline': 'Premium pool villa in Da Nang,<br>10 bookings per month, consistently.',
+    'case.body': 'Withusforyou is Withinter\'s first partner and longest-standing proof. Shortly after launch, it secured an average of 10 team bookings monthly, peaking at 30 during high seasons. Customers arrive directly from Korea, Europe, the US, and Japan.',
+    'case.m1': 'Avg. bookings/mo (teams)',
+    'case.m2': 'Peak maximum (teams/mo)',
+    'case.m3': 'International source countries',
+    'case.f1_title': 'Custom Website',
+    'case.f1_desc': 'Multilingual, mobile-first',
+    'case.f2_title': 'Global Discovery',
+    'case.f2_desc': 'Worldwide inflow architecture',
+    'case.f3_title': 'AI Concierge',
+    'case.f3_desc': '24/7 multilingual support',
+    'case.f4_title': 'Proven Results',
+    'case.f4_desc': '10 avg, 30 peak teams/mo',
+    'process.eyebrow': 'How We Work',
+    'process.title': 'From 0 to launch,<br>in 5 steps.',
+    'p1.title': 'Consult', 'p1.desc': 'Deep dive into your status and goals',
+    'p2.title': 'Analyze', 'p2.desc': 'Market, competition, visibility audit',
+    'p3.title': 'Design', 'p3.desc': 'Custom 3-layer system architecture',
+    'p4.title': 'Build', 'p4.desc': 'Web + engine + AI in parallel',
+    'p5.title': 'Launch', 'p5.desc': 'Continuous data-driven optimization',
+    'team.eyebrow': 'Who We Are',
+    'team.title': 'Built by operators,<br>not agencies.',
+    'team.p1': 'Withinter is built by people who operate businesses on the ground. We experiment in our own establishments first, and only apply systems that produce real results to our partners.',
+    'team.p2': 'We don\'t just write reports like typical agencies.<br>We stay with you until the moment your business meets real customers —<br><em style="color:var(--accent-gold); font-style:normal;">executing together</em>, end to end.',
+    'team.v1_title': 'Operator First',
+    'team.v1_desc': 'Practice over theory. Only methods we\'ve proven ourselves.',
+    'team.v2_title': 'Results-Driven',
+    'team.v2_desc': 'We build real bookings, not beautiful design.',
+    'team.v3_title': 'Long-Term Partnership',
+    'team.v3_desc': 'Launch is not the end. We grow with your data.',
+    'cta.eyebrow': 'Start Here',
+    'cta.title': 'The world is already<br><em>looking for you.</em>',
+    'cta.p': 'Withinter works deeply with a limited number of partners.<br>Talk to Vera now.<br>She responds in any language.',
+    'cta.button': 'Talk to Vera',
+    'cta.hint': '<strong>Vera</strong> — Your AI Concierge · Responds in any language',
+    'footer.tagline': 'Traffic Engineering for Global Success.',
+    'footer.col1': 'Solutions',
+    'footer.col2': 'Company',
+    'footer.powered': 'Powered by <strong style="color:var(--accent-gold);">Vera</strong>.',
+    'vera.status': 'AI Concierge · Online',
+    'vera.greeting': 'Hi! I\'m Vera. Ask me anything about Withinter services. I respond in Korean, English, Tiếng Việt, ภาษาไทย, 中文 — any language you prefer.',
+    'vera.q1': 'Tell me about services',
+    'vera.q2': 'How much does it cost?',
+    'vera.q3': 'I want a consultation',
+    'vera.placeholder': 'Type a message...',
+    'vera.footer': 'Withinter AI Concierge'
+  }
+};
+
+// =============== Language Switcher ===============
+function setLanguage(lang) {
+  document.documentElement.setAttribute('data-lang', lang);
+  document.documentElement.setAttribute('lang', lang);
+  
+  // Update all translatable elements
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (i18n[lang] && i18n[lang][key]) {
+      el.innerHTML = i18n[lang][key];
+    }
+  });
+  
+  // Update placeholders
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder');
+    if (i18n[lang] && i18n[lang][key]) {
+      el.setAttribute('placeholder', i18n[lang][key]);
+    }
+  });
+  
+  // Update active button
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+  });
+  
+  // Save preference
+  try { localStorage.setItem('withinter-lang', lang); } catch(e) {}
+}
+
+document.querySelectorAll('.lang-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    setLanguage(btn.getAttribute('data-lang'));
+  });
+});
+
+// Load saved language
+try {
+  const savedLang = localStorage.getItem('withinter-lang');
+  if (savedLang && (savedLang === 'ko' || savedLang === 'en')) {
+    setLanguage(savedLang);
+  }
+} catch(e) {}
+
+// =============== Navigation ===============
+const nav = document.getElementById('nav');
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+});
+
+navToggle.addEventListener('click', () => {
+  navToggle.classList.toggle('active');
+  navLinks.classList.toggle('active');
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navToggle.classList.remove('active');
+    navLinks.classList.remove('active');
+  });
+});
+
+// =============== Scroll Reveal ===============
+const revealElements = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15,
+  rootMargin: '0px 0px -50px 0px'
+});
+
+revealElements.forEach(el => observer.observe(el));
+
+// =============== Smooth Scroll ===============
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (href === '#') return;
+    const target = document.querySelector(href);
+    if (target) {
+      e.preventDefault();
+      const navHeight = nav.offsetHeight;
+      const targetPosition = target.offsetTop - navHeight;
+      window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+    }
+  });
+});
+
+// =============== Hero Video Fallback ===============
+const heroVideo = document.querySelector('.hero-video');
+if (heroVideo) {
+  heroVideo.addEventListener('error', () => heroVideo.style.display = 'none');
+  const videoSource = heroVideo.querySelector('source');
+  if (videoSource) {
+    fetch(videoSource.src, { method: 'HEAD' })
+      .then(res => { if (!res.ok) heroVideo.style.display = 'none'; })
+      .catch(() => heroVideo.style.display = 'none');
+  }
+}
+
+// =============== Vera AI Concierge ===============
+const veraButton = document.getElementById('veraButton');
+const veraChat = document.getElementById('veraChat');
+const veraMessages = document.getElementById('veraMessages');
+const veraInput = document.getElementById('veraInput');
+const veraSend = document.getElementById('veraSend');
+const veraQuickReplies = document.getElementById('veraQuickReplies');
+
+function openVera() {
+  veraChat.classList.add('open');
+  veraButton.classList.add('open');
+  setTimeout(() => veraInput.focus(), 300);
+}
+
+function closeVera() {
+  veraChat.classList.remove('open');
+  veraButton.classList.remove('open');
+}
+
+veraButton.addEventListener('click', () => {
+  if (veraChat.classList.contains('open')) {
+    closeVera();
+  } else {
+    openVera();
+  }
+});
+
+function addMessage(text, type) {
+  const msg = document.createElement('div');
+  msg.className = 'vera-message ' + type;
+  msg.textContent = text;
+  veraMessages.appendChild(msg);
+  veraMessages.scrollTop = veraMessages.scrollHeight;
+  return msg;
+}
+
+function showTyping() {
+  return addMessage('...', 'bot');
+}
+
+// Temporary local response (백엔드 연결 전 임시 버전)
+function getTempResponse(userMsg) {
+  const currentLang = document.documentElement.getAttribute('data-lang') || 'ko';
+  const msg = userMsg.toLowerCase();
+  
+  const responses = {
+    ko: {
+      service: 'Withinter는 3가지 핵심 서비스를 제공합니다: Digital Presence (다국어 웹사이트), Traffic Engineering (글로벌 발견 레이어), AI Concierge (24시간 다국어 응대). 더 자세히 듣고 싶으신 부분 있으신가요?',
+      price: '가격은 업장 상황에 따라 맞춤 제안드립니다. 챗봇 유무, 커스텀 플랫폼 등 선택 사항에 따라 달라집니다. 구체적인 상담을 원하시면 이름과 비즈니스 정보를 남겨주세요.',
+      consult: '좋습니다! 상담을 위해 간단히 알려주세요:\n1. 비즈니스 이름과 업종\n2. 현재 상황 (매출/온라인 노출)\n3. 가장 고민되는 부분\n\n라미남 대표가 직접 확인 후 연락드립니다.',
+      default: '좋은 질문이세요! 곧 전문 상담원이 확인 후 답변드릴게요. 비즈니스 이름과 연락 방법을 알려주시면 라미남 대표가 직접 연락드립니다.'
+    },
+    en: {
+      service: 'Withinter offers 3 core services: Digital Presence (websites), Traffic Engineering (discovery engine), AI Concierge (AI consultation). Let me know what you\'d like to learn more about!',
+      price: 'Pricing is customized based on your business. Factors include chatbot integration, custom platform, and more. For a specific quote, please share your name and business details.',
+      consult: 'Great! To start your consultation, please share:\n1. Business name and type\n2. Current situation (revenue/online presence)\n3. Main concerns\n\nOur team will get back to you personally.',
+      default: 'Good question! Our team will review and respond shortly. Please share your business name and preferred contact method.'
+    }
+  };
+  
+  const r = responses[currentLang] || responses.ko;
+  
+  if (msg.includes('서비스') || msg.includes('service')) return r.service;
+  if (msg.includes('가격') || msg.includes('price') || msg.includes('cost')) return r.price;
+  if (msg.includes('상담') || msg.includes('consult')) return r.consult;
+  return r.default;
+}
+
+function sendMessage(text) {
+  if (!text.trim()) return;
+  addMessage(text, 'user');
+  veraInput.value = '';
+  
+  // Hide quick replies after first message
+  veraQuickReplies.style.display = 'none';
+  
+  // Simulate typing
+  const typing = showTyping();
+  
+  setTimeout(() => {
+    typing.remove();
+    addMessage(getTempResponse(text), 'bot');
+  }, 800);
+}
+
+veraSend.addEventListener('click', () => sendMessage(veraInput.value));
+
+veraInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') sendMessage(veraInput.value);
+});
+
+veraQuickReplies.addEventListener('click', (e) => {
+  if (e.target.classList.contains('vera-quick-reply')) {
+    const msg = e.target.getAttribute('data-message');
+    sendMessage(msg);
+  }
+});
+
+// Make openVera global for onclick buttons
+window.openVera = openVera;
+</script>
+
+</body>
+</html>
